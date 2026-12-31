@@ -2,6 +2,11 @@
 
 **[DOWNLOAD / POBIERZ](https://github.com/korzychxp/Vendetta-RavensCry-Performance-Fix/releases/latest)**
 
+<img width="997" height="626" alt="obraz" src="https://github.com/user-attachments/assets/56e77282-8400-4263-9445-3345f620cc9e" />
+
+<img width="1031" height="577" alt="obraz" src="https://github.com/user-attachments/assets/371408cf-8c60-4f77-a26e-88ba3c54d231" />
+
+
 ## English
 
 Does Vendetta: Curse of Raven's Cry stutter even on a strong PC? This patch is for you.
