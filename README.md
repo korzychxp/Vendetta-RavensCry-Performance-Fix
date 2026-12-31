@@ -2,10 +2,9 @@
 
 **[DOWNLOAD / POBIERZ](https://github.com/korzychxp/Vendetta-RavensCry-Performance-Fix/releases/latest)**
 
-<img width="997" height="626" alt="obraz" src="https://github.com/user-attachments/assets/56e77282-8400-4263-9445-3345f620cc9e" />
+<img width="1017" height="578" alt="obraz" src="https://github.com/user-attachments/assets/5301c4b1-95e8-4b5b-a324-975800a27424" />
 
-<img width="1031" height="577" alt="obraz" src="https://github.com/user-attachments/assets/371408cf-8c60-4f77-a26e-88ba3c54d231" />
-
+<img width="995" height="597" alt="{11CDE115-B844-482D-8903-5937AFE54D7A}" src="https://github.com/user-attachments/assets/3afc900d-e04c-4d29-91cd-d0e4ecc760eb" />
 
 ## English
 
