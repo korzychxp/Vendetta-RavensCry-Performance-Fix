@@ -55,4 +55,8 @@ Zalecane: skopiuj też trzy pliki .dll z folderu DXVK.
 Tylko Steam, wersja 1.10. Nie wszystko w grze sprawdziłem, więc zapisuj częściej. Więcej w README w paczce.
 
 ---
-Author / autor: korzychxp. SMAA: Jorge Jimenez et al. DXVK: Philip Rebohle, Joshua Ashton and others.
+Idea, direction and in-game testing: korzychxp. Code and texts written with Claude (AI).
+
+Pomysł, kierunek i testy w grze: korzychxp. Kod i teksty napisane z pomocą Claude (AI).
+
+SMAA: Jorge Jimenez et al. DXVK: Philip Rebohle, Joshua Ashton and others.
